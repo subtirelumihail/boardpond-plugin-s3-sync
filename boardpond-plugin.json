@@ -1,0 +1,11 @@
+{
+  "id": "s3-sync",
+  "name": "S3 Sync",
+  "version": "0.1.0",
+  "description": "Sync your boards to your own S3 bucket: AWS S3, Cloudflare R2, Backblaze B2, MinIO or any S3-compatible storage. Automatic or manual.",
+  "author": "Subtirelu Mihail",
+  "homepage": "https://github.com/subtirelumihail/boardpond-plugin-s3-sync",
+  "icon": "🪣",
+  "main": "dist/plugin.js",
+  "apiVersion": 1
+}

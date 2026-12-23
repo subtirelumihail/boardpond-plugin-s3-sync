@@ -1,0 +1,19 @@
+{
+  "name": "boardpond-plugin-s3-sync",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Sync Boardpond to your own S3 bucket (AWS S3, Cloudflare R2, Backblaze B2, MinIO\u2026)",
+  "scripts": {
+    "build": "esbuild src/main.ts --bundle --format=esm --target=es2022 --outfile=dist/plugin.js",
+    "dev": "esbuild src/main.ts --bundle --format=esm --target=es2022 --outfile=dist/plugin.js --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "esbuild test/*.test.ts --bundle --platform=node --format=esm --outdir=.test --out-extension:.js=.mjs --log-level=warning && node --test .test/*.mjs",
+    "check": "npm run typecheck && npm run build && npm test && node scripts/check-manifest.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "typescript": "~5.9.0"
+  }
+}
